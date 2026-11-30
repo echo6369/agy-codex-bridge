@@ -1,0 +1,30 @@
+{
+  "name": "agy-codex-bridge",
+  "version": "0.1.0",
+  "description": "Google Antigravity 的 Codex 审核与执行协同桥接插件",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check:dist": "node scripts/build.mjs --check",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run check:dist && node --test tests/*.test.mjs",
+    "smoke": "npm run build && node scripts/smoke.mjs",
+    "install:local": "npm run build && node scripts/install-local.mjs",
+    "start:mcp": "node dist/mcp-server.js"
+  },
+  "keywords": [
+    "antigravity",
+    "agy",
+    "codex",
+    "mcp",
+    "code-review"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "typescript": "^5.8.3"
+  }
+}

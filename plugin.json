@@ -1,0 +1,17 @@
+{
+  "name": "agy-codex-bridge",
+  "displayName": "Codex Bridge",
+  "version": "0.1.0",
+  "description": "在 AGY 对话中直接调用 Codex 审核方案、审核修改或执行任务。",
+  "author": {
+    "name": "echo6369",
+    "url": "https://github.com/echo6369"
+  },
+  "repository": "https://github.com/echo6369/agy-codex-bridge",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "让 Codex 审核当前方案",
+    "让 Codex 执行当前方案",
+    "让 Codex 审核当前修改"
+  ]
+}
